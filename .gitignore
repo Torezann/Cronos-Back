@@ -1,0 +1,98 @@
+# ============================
+# .NET build output
+# ============================
+bin/
+obj/
+out/
+publish/
+*.dll
+*.pdb
+
+# ============================
+# Rider / VS / VS Code
+# ============================
+.vs/
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# ============================
+# Test / coverage
+# ============================
+[Tt]est[Rr]esult*/
+coverage/
+*.trx
+*.coverage
+*.coveragexml
+
+# ============================
+# Secrets & connection strings (NEVER commit)
+# ============================
+# Only appsettings.json and appsettings.Development.json are meant to be tracked, and only
+# ever with placeholders — real values always go through user-secrets or env vars. Block every
+# other environment-specific appsettings file by default (Production, Staging, local overrides, ...).
+appsettings.*.json
+!appsettings.json
+!appsettings.Development.json
+appsettings.Secrets.json
+secrets.json
+*.pfx
+*.p12
+*.key
+*.pem
+*.crt
+*.cer
+*connectionstring*
+*connection-string*
+*credential*
+*secret*
+*apikey*
+*api_key*
+*.env
+.env
+.env.*
+!.env.example
+
+# .NET user-secrets are stored outside the repo (~/.microsoft/usersecrets) by design —
+# this just guards against anyone accidentally copying them in.
+**/UserSecrets/
+usersecrets.json
+
+# Supabase / database
+*.pgpass
+pgpass
+supabase/.branches/
+supabase/.temp/
+
+# SSH / GPG keys
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+*.gpg
+*.asc
+
+# ============================
+# Logs
+# ============================
+*.log
+logs/
+
+# ============================
+# OS files
+# ============================
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+
+# ============================
+# EF Core
+# ============================
+efbundle
+*.sql.bak
